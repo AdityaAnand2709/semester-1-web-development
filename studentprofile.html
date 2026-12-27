@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Profile Cards</title>
+
+    <style>
+
+        /* Main Container */
+        .container {
+            border: 2px solid black;
+            width: 85%;
+            height: 190px;
+            margin: 25px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+        }
+
+        /* Profile Card */
+        .card {
+            width: 220px;
+            height: 160px;
+            background-color: white;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            text-align: center;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        /* Circle for Initials */
+        .circle {
+            width: 64px;
+            height: 64px;
+            background-color: #087cf0;
+            color: white;
+            border-radius: 50%;
+            margin: 5px auto 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        /* Student Name */
+        .card h3 {
+            font-size: 14px;
+            margin: 5px 0;
+        }
+
+        /* Student Details */
+        .card p {
+            font-size: 11px;
+            color: #555;
+            margin: 4px 0;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h3>Output:</h3>
+
+    <p>
+        Three student profile cards arranged in a row,
+        aligned at the center of the page.
+    </p>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- First Student Card -->
+        <div class="card">
+
+            <div class="circle">JK</div>
+
+            <h3>Jeet Kumar</h3>
+
+            <p>B.Tech - CSE</p>
+            <p>Roll No: 21CS1007</p>
+            <p>1st Year</p>
+
+        </div>
+
+        <!-- Second Student Card -->
+        <div class="card">
+
+            <div class="circle">AR</div>
+
+            <h3>Asha Rani</h3>
+
+            <p>B.Tech - IT</p>
+            <p>Roll No: 21IT1012</p>
+            <p>1st Year</p>
+
+        </div>
+
+        <!-- Third Student Card -->
+        <div class="card">
+
+            <div class="circle">RK</div>
+
+            <h3>Rohit Kumar</h3>
+
+            <p>B.Tech - ECE</p>
+            <p>Roll No: 21EC1009</p>
+            <p>1st Year</p>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

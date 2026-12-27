@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ShopEase Responsive Navbar</title>
+
+    <style>
+
+        /* Universal Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        /* Main Navbar */
+        .navbar {
+            background-color: #222;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 30px;
+        }
+
+        /* Logo */
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        /* Hamburger Button */
+        .menu-btn {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 40px;
+            cursor: pointer;
+        }
+
+        /* Cart and Login */
+        .nav-buttons {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-buttons a {
+            color: white;
+            text-decoration: none;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* Navigation Menu */
+        .nav-menu {
+            background-color: #333;
+            text-align: center;
+            padding: 20px;
+            display: block;
+        }
+
+        /* Menu Links */
+        .nav-menu a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            font-size: 22px;
+            padding: 15px;
+        }
+
+        /* Hover Effect */
+        .nav-menu a:hover {
+            background-color: #444;
+        }
+
+        /* Hide Menu */
+        .nav-menu.hide {
+            display: none;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+
+        <!-- Logo -->
+        <div class="logo">
+            ShopEase
+        </div>
+
+        <!-- Hamburger Button -->
+        <button class="menu-btn" onclick="toggleMenu()">
+            ☰
+        </button>
+
+        <!-- Cart and Login -->
+        <div class="nav-buttons">
+            <a href="#">Cart 🛒</a>
+            <a href="#">Login</a>
+        </div>
+
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav class="nav-menu" id="navMenu">
+
+        <a href="#">Home</a>
+
+        <a href="#">Products</a>
+
+        <a href="#">Categories</a>
+
+        <a href="#">Deals</a>
+
+        <a href="#">Contact</a>
+
+    </nav>
+
+    <!-- JavaScript -->
+    <script>
+
+        function toggleMenu() {
+
+            var menu = document.getElementById("navMenu");
+
+            menu.classList.toggle("hide");
+
+        }
+
+    </script>
+
+</body>
+
+</html>

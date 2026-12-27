@@ -1,0 +1,172 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ShopEasy Product Page</title>
+
+    <style>
+
+        /* Reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Body */
+        body {
+            background: #f7f8fb;
+            color: #111;
+            padding: 14px;
+        }
+
+        /* Main Border */
+        .page {
+            border: 2px solid black;
+            padding: 12px;
+            min-height: 352px;
+        }
+
+        /* Header */
+        .site-header {
+            background: #222;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            margin-bottom: 13px;
+        }
+
+        .site-header h1 {
+            font-size: 22px;
+        }
+
+        /* Container */
+        .container {
+            width: 310px;
+            margin: 0 auto;
+        }
+
+        /* Product Card */
+        .product-card {
+            background: white;
+            border: 1px solid #e0e4ef;
+            padding: 9px;
+            width: 100%;
+            border-radius: 4px;
+        }
+
+        /* Product Image */
+        .product-image {
+            width: 100%;
+            height: 148px;
+            object-fit: cover;
+            display: block;
+            margin-bottom: 8px;
+            border: 1px solid #ddd;
+        }
+
+        /* Product Title */
+        .product-title {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        /* Description */
+        .product-desc {
+            font-size: 11px;
+            color: #444;
+            margin-bottom: 8px;
+        }
+
+        /* Price */
+        .price-row {
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #0b6b3a;
+            font-size: 12px;
+            margin-right: 8px;
+        }
+
+        .old-price {
+            color: #888;
+            font-size: 11px;
+            text-decoration: line-through;
+        }
+
+        /* Button */
+        .add-cart {
+            display: block;
+            width: 100%;
+            padding: 7px;
+            background: #0066cc;
+            color: white;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+
+        /* Responsive */
+        @media (max-width: 400px) {
+            .container {
+                width: 100%;
+                max-width: 310px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- Header -->
+        <header class="site-header">
+            <h1>ShopEasy</h1>
+        </header>
+
+        <!-- Product Section -->
+        <main class="container">
+
+            <section class="product-card">
+
+                <img
+                    class="product-image"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQixkkj9T7IsDuahTPrQwUD0xkkL1INMVBUBA&s"
+                    alt="Green T-Shirt">
+
+                <h2 class="product-title">
+                    Classic Cotton T-Shirt
+                </h2>
+
+                <p class="product-desc">
+                    Soft, breathable cotton. Regular fit.
+                    Available in multiple colors.
+                </p>
+
+                <div class="price-row">
+                    <span class="price">₹799</span>
+                    <span class="old-price">₹1,199</span>
+                </div>
+
+                <button class="add-cart">
+                    Add to Cart
+                </button>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
+

@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Responsive Product Grid</title>
+
+    <style>
+
+        /* Universal Reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Main Container */
+        .container {
+            width: 88%;
+            min-height: 245px;
+            margin: 20px auto;
+            padding: 20px 6px;
+            border: 2px solid #333;
+            background-color: #f5f5f5;
+        }
+
+        /* Heading */
+        h2 {
+            text-align: center;
+            font-size: 16px;
+            margin-bottom: 14px;
+        }
+
+        /* Product Grid */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+        }
+
+        /* Product Card */
+        .product-card {
+            background-color: white;
+            padding: 12px;
+            text-align: center;
+            border-radius: 6px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.12);
+        }
+
+        /* Product Image */
+        .product-card img {
+            width: 100%;
+            height: 20px;
+            object-fit: contain;
+            margin-bottom: 5px;
+        }
+
+        /* Product Name */
+        .product-card h3 {
+            font-size: 12px;
+            margin-bottom: 8px;
+        }
+
+        /* Product Description */
+        .product-card p {
+            font-size: 9px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        /* Product Price */
+        .price {
+            font-size: 10px;
+            font-weight: bold;
+        }
+
+        /* Tablet View */
+        @media (max-width: 1024px) {
+
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+        /* Mobile View */
+        @media (max-width: 600px) {
+
+            .container {
+                width: 95%;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <h2>Responsive Product Grid</h2>
+
+        <div class="product-grid">
+
+            <!-- Product 1 -->
+            <div class="product-card">
+
+                <img src="product1.jpg" alt="Product 1">
+
+                <h3>Product 1</h3>
+
+                <p>High-quality item with great features.</p>
+
+                <div class="price">₹499</div>
+
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+
+                <img src="product2.jpg" alt="Product 2">
+
+                <h3>Product 2</h3>
+
+                <p>Durable and stylish for daily use.</p>
+
+                <div class="price">₹799</div>
+
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+
+                <img src="product3.jpg" alt="Product 3">
+
+                <h3>Product 3</h3>
+
+                <p>Lightweight and comfortable.</p>
+
+                <div class="price">₹1,299</div>
+
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+
+                <img src="product4.jpg" alt="Product 4">
+
+                <h3>Product 4</h3>
+
+                <p>Trendy design with premium quality.</p>
+
+                <div class="price">₹999</div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
